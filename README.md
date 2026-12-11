@@ -18,7 +18,7 @@ Software Engineer | Full-Stack & Frontend Developer
 
 🚀 About Me
 
-I'm a Computer Science student and Software Engineer passionate about building modern, scalable, and user-friendly software applications.
+I'm a Software Engineer passionate about building modern, scalable, and user-friendly software applications.
 
 My primary focus is Full-Stack and Frontend Development. I enjoy working on real-world projects, developing reusable components, integrating APIs, and solving programming challenges.
 
